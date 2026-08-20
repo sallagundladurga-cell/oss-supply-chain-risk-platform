@@ -1,0 +1,10 @@
+# dbt-duckdb profile. Not read from ~/.dbt/profiles.yml by default -
+# run dbt with `--profiles-dir .` (or `DBT_PROFILES_DIR=.`) from this
+# directory, as documented in the top-level README.
+oss_supply_chain_risk:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: ../data/warehouse/risk_platform.duckdb
+      threads: 4

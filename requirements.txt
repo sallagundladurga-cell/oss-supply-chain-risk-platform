@@ -1,0 +1,12 @@
+requests>=2.31
+networkx>=3.2
+python-dotenv>=1.0
+packaging>=23.2
+pandas>=2.1
+duckdb>=0.10
+dbt-core>=1.7
+dbt-duckdb>=1.7
+streamlit>=1.30
+graphviz>=0.20
+pytest>=7.4
+apache-airflow>=2.8

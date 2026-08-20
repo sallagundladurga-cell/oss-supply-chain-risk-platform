@@ -1,0 +1,12 @@
+version: 2
+
+sources:
+  - name: raw
+    meta:
+      external_location: "../data/raw/{name}.csv"
+    tables:
+      - name: packages
+      - name: edges
+      - name: github_signals
+      - name: vulnerabilities
+      - name: risk_scores

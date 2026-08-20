@@ -1,0 +1,35 @@
+version: 2
+
+models:
+  - name: stg_packages
+    columns:
+      - name: package_id
+        tests:
+          - unique
+          - not_null
+
+  - name: stg_edges
+    columns:
+      - name: parent_id
+        tests:
+          - not_null
+      - name: child_id
+        tests:
+          - not_null
+
+  - name: stg_github_signals
+    columns:
+      - name: package_id
+        tests:
+          - unique
+          - not_null
+
+  - name: stg_risk_scores
+    columns:
+      - name: package_id
+        tests:
+          - unique
+          - not_null
+      - name: total_score
+        tests:
+          - not_null

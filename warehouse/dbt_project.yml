@@ -1,0 +1,24 @@
+name: oss_supply_chain_risk
+version: "1.0.0"
+config-version: 2
+
+profile: oss_supply_chain_risk
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+
+target-path: "target"
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+models:
+  oss_supply_chain_risk:
+    staging:
+      +materialized: view
+      +schema: staging
+    marts:
+      +materialized: table
+      +schema: marts

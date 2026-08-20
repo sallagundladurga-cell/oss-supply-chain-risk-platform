@@ -1,0 +1,20 @@
+version: 2
+
+models:
+  - name: mart_package_risk
+    description: One row per package with registry metadata, GitHub health signals, and its final weighted risk score.
+    columns:
+      - name: package_id
+        tests:
+          - unique
+          - not_null
+
+  - name: mart_dependency_edges
+    description: Dependency edges annotated with both endpoints' risk score, for dependency-tree visualization.
+    columns:
+      - name: parent_id
+        tests:
+          - not_null
+      - name: child_id
+        tests:
+          - not_null
